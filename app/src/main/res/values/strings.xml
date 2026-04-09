@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Kindi_wellnessApp</string>
+    <string name="health_and_wellness">Health and wellness</string>
+    <string name="medication">Medication</string>
+    <string name="medication_content">Medication\n\n1.
+        🩺 General Guidelines for Taking Medication and Supplements
+💊 1. Follow the dosage strictly
+Always take the recommended dose
+Do NOT take more hoping it works faster
+Check the label or doctor’s instructions
+⏰ 2. Take at the right time
+Some meds should be taken:
+Before meals (empty stomach)
+After meals (to avoid stomach irritation)
+Keep a consistent schedule (same time daily)
+🥤 3. Use water (not other drinks)
+Take medicine with clean water
+Avoid:
+Soda
+Energy drinks
+Alcohol
+Some drinks can reduce effectiveness or cause reactions
+🍽️ 4. Food matters
+Some supplements work better with food:
+Vitamins (like A, D, E, K)
+Others should be taken alone
+⚠️ 5. Don’t mix randomly
+Avoid combining:
+Multiple medications
+Supplements + medicine
+Unless advised by a professional
+📅 6. Don’t skip or double doses
+If you miss a dose:
+Take it when you remember (if not too late)
+Don’t double the next dose
+🧴 7. Store properly
+Keep in a cool, dry place
+Away from sunlight
+Out of reach of children
+🚫 8. Check expiry dates
+Expired medicine may:
+Not work
+Be unsafe
+👩‍⚕️ 9. Know when to see a doctor
+Symptoms don’t improve
+Side effects appear
+Allergic reactions (rash, swelling, difficulty breathing)
+🌿 10. Supplements are NOT a replacement
+Supplements support health
+They do NOT replace:
+Proper meals
+Medical treatment
+💡 Bonus (Great for your app UX)
+
+You can add features like:
+
+✅ Reminder notifications
+✅ “Taken / Missed” tracker
+✅ Warning pop-ups (e.g., “Don’t mix with alcohol”)
+✅ Simple icons (before food / after food)
+📱 Example text (you can copy into your app)
+
+“Always follow the recommended dosage and timing when taking medication or supplements. Do not mix different medicines without professional advice. Take with water, store properly, and consult a healthcare provider if symptoms persist.”
+
+
+    </string>
+    <string name="nutrition">Nutrition\n\n1.
+        VitaminA foods\n\n2.
+        Carrots  – one of the best sources\n\n3.
+        Sweet potatoes  – extremely rich and nutritious\n\n4.
+        Spinach – great for overall health\n\n5.
+        Kale – packed with vitamins\n\n6.
+        Pumpkin  – especially in soups or stews\n\n7.
+
+        VitaminB foods\n\n1.
+          Whole Grains (Energy + B Vitamins)
+          Bananas  – rich in B6
+          Avocados  – contain several B vitamins
+          Oranges \n\n2.
+        Breakfast:
+
+2 boiled eggs + whole wheat bread + tea
+
+Lunch:
+
+Rice + ndengu (green grams)
+
+Dinner:
+
+Cabbage + chapati\n\n3.
+        Breakfast:
+
+Sweet potatoes + groundnuts
+
+Lunch:
+
+Beans + brown rice + sukuma wiki
+
+Dinner:
+
+Scrambled eggs + toast + avocado\n\n4.
+        Breakfast:
+
+Oats + milk
+
+Lunch:
+
+Githeri + greens
+
+Dinner:
+
+Fish (omena if on budget 🐟) + ugali + vegetable\n\n5.
+
+
+
+
+    </string>
+    <string name="healthy_recipes">Healthy Recipes</string>
+    <string name="healthy_recipes_content">    Healthy Recipes\n\n1.
+        Fruit salad\nA mix of fresh fruits like bananas,apples and orange.\n\n2.
+        Grilled chicken\nLow -fat grilled chicken served with vegetables.n\n3.
+        Vegetable stir fry\n carrots,broccoli and pepper cooked lightly.n\n4.
+        Oat meal Breakfast\nOats with milk and fruits.\n\n5.
+        Ovacado toast\nWhole Grain bread topped with ovocado.n\n6.
+        Boiled eggs\nRich in protein and easy to prepare.n\n7.
+        Smoothie bowl\nBlend fruits with yogurt and nuts.\n\n8.
+        Brown rice and beans\nHealthy and full of fiber.\n\n9.
+        Baked fish\nFish baked with lemon and spices.n\n10.
+        Greek Yogurt with honey\nGood for digestion and very nutritious.
+    </string>
+
+
+
+</resources>
